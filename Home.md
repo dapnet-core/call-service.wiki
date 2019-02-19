@@ -18,7 +18,7 @@ Hier ein komplettes Beispiel:
             {"ric": 5678, "function": 1}
         ],
         "subscribers": ["dl1abc"],
-        "subscriber_groups": ["rwth-afu]
+        "subscriber_groups": ["rwth-afu"]
     },
     "distribution": {
         "transmitters": ["dl2ic"],
