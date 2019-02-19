@@ -16,7 +16,9 @@ Hier ein komplettes Beispiel:
         "pocsag": [
             {"ric": 1234, "function": 2},
             {"ric": 5678, "function": 1}
-        ]
+        ],
+        "subscribers": ["dl1abc"],
+        "subscriber_groups": ["rwth-afu]
     },
     "distribution": {
         "transmitters": ["dl2ic"],
