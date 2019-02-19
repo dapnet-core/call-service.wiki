@@ -23,6 +23,7 @@ Hier ein komplettes Beispiel:
     "distribution": {
         "transmitters": ["dl2ic"],
         "transmitter_groups": ["dl.nw"]
-    }
+    },
+    "expires_on": "<ISO Format Date and Time>"
 }
 ```
